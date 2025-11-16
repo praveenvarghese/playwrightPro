@@ -1,0 +1,26 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+/node_modules
+
+
+# Testing
+/coverage
+test-report.json
+test-results/
+tests-examples/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+
+
+
+**/.idea/
+**/.vscode/
+
+# Anything generated in the api folder,
+/src/api/
+/test-results/
+
+/.history/
